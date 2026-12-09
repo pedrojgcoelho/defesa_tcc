@@ -1,0 +1,85 @@
+Concluido 2026-01-01
+Concluido 2026-01-08
+Concluido 2026-01-15
+Concluido 2026-01-22
+Concluido 2026-01-29
+Concluido 2026-01-31
+{
+  "year": 2026,
+  "month": 1,
+  "latitude": -21.76,
+  "longitude": -43.35,
+  "timezone": "UTC-03:00",
+  "aggregation_timezone": "UTC",
+  "start_local": "2025-12-31T21:00:00-03:00",
+  "end_exclusive_local": "2026-01-31T21:00:00-03:00",
+  "minutes": 44640,
+  "solar_2026_available": true,
+  "module_nominal_wp": 650,
+  "source_header": {
+    "title": "NASA/POWER Source Native Resolution Hourly Data",
+    "api": {
+      "version": "v2.10.5",
+      "name": "POWER Hourly API"
+    },
+    "sources": [
+      "MERRA2",
+      "SYN1DEG",
+      "POWER"
+    ],
+    "fill_value": -999.0,
+    "time_standard": "UTC",
+    "start": "20260101",
+    "end": "20260131"
+  },
+  "source_sha256": "d66d62bde739c1d29abcdd5ee6e8375f99a6b49bf82a276342f491f0cc1967c9",
+  "source_url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,ALLSKY_SFC_SW_DNI,ALLSKY_SFC_SW_DIFF,T2M,PS&community=RE&longitude=-43.35&latitude=-21.76&start=20260101&end=20260131&format=JSON&time-standard=UTC",
+  "forcing": "DNI e DHI horarios constantes; GHI reconstruida por DNI*sin(h)+DHI",
+  "config": {
+    "latitude": -21.76,
+    "longitude": -43.35,
+    "pressure_kpa": 92.0,
+    "temperature_k": 298.15,
+    "gcr": 0.35,
+    "limit_deg": 60.0,
+    "area_m2": 3.25,
+    "efficiency": 0.2,
+    "albedo": 0.2,
+    "horizon_s": 600,
+    "sample_s": 60,
+    "grid_deg": 1.0,
+    "speed_deg_s": 1.0,
+    "startup_wh": 0.02,
+    "travel_wh_deg": 0.002,
+    "wear_wh_deg": 0.0,
+    "margin_wh": 0.02,
+    "deadband_deg": 0.5,
+    "min_interval_s": 120,
+    "min_elevation_deg": 3.0,
+    "max_weather_age_s": 180.0
+  },
+  "results": [
+    {
+      "strategy": "soltrack_backtracking",
+      "gross_wh": 99046.90971526408,
+      "motor_wh": 199.31531547251686,
+      "net_wh": 98847.59439979156,
+      "movements": 9223,
+      "travel_deg": 7427.657736258456,
+      "fault_minutes": 0,
+      "fallback_minutes": 0
+    },
+    {
+      "strategy": "rael",
+      "gross_wh": 100479.6177961014,
+      "motor_wh": 51.32639489384516,
+      "net_wh": 100428.29140120753,
+      "movements": 2126,
+      "travel_deg": 4403.197446922614,
+      "fault_minutes": 0,
+      "fallback_minutes": 0
+    }
+  ],
+  "ghi_original_kwh_m2": 151.90198000000012,
+  "ghi_reconstructed_kwh_m2": 140.99874151612016
+}
